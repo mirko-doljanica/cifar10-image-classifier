@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+torch
+torchvision
+transformers
+streamlit
+fastapi
+uvicorn
+jupyter
+ipykernel
