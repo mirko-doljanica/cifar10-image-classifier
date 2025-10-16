@@ -95,6 +95,16 @@ torch.manual_seed(42)
 random.seed(42)
 np.random.seed(42)
 
+Bonus: Streamlit inference app
+
+A small web app to upload images and get CIFAR-10 predictions.
+
+Setup:
+```bash
+conda create -n cifarapp python=3.12 -y
+conda activate cifarapp
+pip install -r requirements.txt
+
 Roadmap (Ideas for Improvement)
 	•	Move training loop to src/train.py script
 	•	Add confusion matrix and per-class accuracy

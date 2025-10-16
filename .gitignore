@@ -9,3 +9,12 @@ __pycache__/
 .venv/
 data/
 models/
+
+# Streamlit / checkpoints
+models/*
+!models/.gitkeep
+*.pth
+*.pt
+*.ckpt
+/.streamlit/
+__pycache__/
